@@ -1,0 +1,11 @@
+ccxt[async]
+pandas
+pandas-ta
+python-telegram-bot
+aiosqlite
+httpx
+feedparser
+nltk
+websockets
+scipy
+scikit-learn
